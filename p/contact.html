@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+     <link rel="stylesheet" href="C:\Users\alqrn\OneDrive\Desktop\project 1\style.css">
+</head>
+
+<body>
+
+<ul class="nav-ul">
+<li class="nav-li"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-li"><a class="nav-link" href="cities.html">Cities</a></li>
+<li class="nav-li"><a class="nav-link" href="places.html">Places</a></li>
+<li class="nav-li"><a class="nav-link" href="activities.html">Activities</a></li>
+<li class="nav-li"><a class="nav-link" href="contact.html">Contact</a></li>
+<li class="nav-li"><a class="nav-link"href="about.html">About</a></li>
+
+</ul>
+
+
+<body>
+
+
+<h1 class="header"> تواصل معنا الآن </h1>
+<br><br>
+
+
+<form>
+<fieldset style="text-align:center;" >
+<legend> تواصل معنا عبر </legend> 
+<label for="nam1">الاسم </label>
+<input type="text" id="nam1" placeholder="احمد "name ="username" >
+<br> <br>
+<label for="em1">البريد الالكتروني </label>
+<input type="Email"id="em1" placeholder="email0@any.com"name="useremail" required>
+<br><br>
+<label for="ph1">رقم الهاتف</label>
+<input type="tel"id="ph1" name="userphone"placeholder="050000000" pattern="" required>
+<br><br>
+
+
+<input type="reset" value="reset">
+<input type="submit" value="submit">
+
+</fieldset>
+</form>
+<script>
+function validateForm() {
+
+  let email = document.getElementById("email").value;
+
+
+  if (!email.includes("@")) {
+
+    alert("Please enter a valid email");
+
+    return false;
+
+  }
+
+}
+
+</script>
+
+</body>
+</html>

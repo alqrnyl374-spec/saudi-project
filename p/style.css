@@ -1,0 +1,156 @@
+
+body {
+    margin: 0;
+    font-family: Arial, ;
+    background: gray;
+}
+
+
+.nav-ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: #2e7d32;
+    text-align: center
+}
+
+.nav-li {
+    display:inline-block;
+}
+
+.nav-link {
+    display: block;
+    padding: 15px 20px ;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    background-color: #1b5e20;
+    border-radius: 5px;
+}
+
+
+.header {
+    text-align: center;
+    margin-top: 40px;
+    color: white;
+}
+
+
+
+
+button {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    
+}
+
+button:hover {
+    background-color: #1b5e20;
+}
+
+
+.card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+    background-color: white;
+    text-align: center;
+}
+
+
+img {
+    border-radius: 10px;
+}
+
+
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #2e7d32;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+
+.img {
+    width: 120px;
+    height: 80px;
+}
+
+
+.box {
+    width: 90%;
+    margin: auto;
+    text-align: center;
+}
+
+
+.text {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+#title {
+    color: darkgreen;
+    margin-top: 30px;
+}
+
+
+
+
+.project-title {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.team-table {
+    width: 60%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.team-table th, .team-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.team-table th {
+    background-color: lightgreen;
+}
+#video-section {
+    width: 100%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+video {
+    border-radius: 10px;
+
+
